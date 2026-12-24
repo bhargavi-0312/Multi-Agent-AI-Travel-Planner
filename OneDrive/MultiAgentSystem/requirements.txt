@@ -41,3 +41,15 @@ pydantic>=2.5.0
 
 # Optional (for advanced parsing / HTML cleanup)
 html5lib>=1.1
+streamlit
+langgraph
+langgraph-checkpoint-postgres
+langchain-core
+langchain-groq
+langchain-community
+tavily-python
+python-dotenv
+psycopg[binary]
+requests
+beautifulsoup4
+pandas
